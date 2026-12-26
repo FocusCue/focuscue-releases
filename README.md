@@ -4,7 +4,7 @@ Official desktop installer downloads for **FocusCue** — Speaking Timer, Task P
 
 ## Latest Downloads
 
-Visit the [Releases](https://github.com/paramten17/focuscue-releases/releases/latest) page to download the latest installer for your platform:
+Visit the [Releases](https://github.com/FocusCue/focuscue-releases/releases/latest) page to download the latest installer for your platform:
 
 - **Windows (x64)**: `FocusCue Setup <version>.exe` (or `.appx` package)
 - **macOS (Apple Silicon / M-series)**: `focuscue_mseries.dmg`
